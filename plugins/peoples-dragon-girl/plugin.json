@@ -1,30 +1,32 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "peoples-dragon-girl",
-  "version": "1.1.0",
-  "description": "This Windows companion checks launcher files, animation settings, wallpaper preferences and runtime availability. It also explains how to adjust the visuals or diagnose a missing farewell.",
-  "author": {
-    "name": "yuyi221"
-  },
-  "extensions": {
-    "com.openai": {
-      "requires_local_executor": true,
-      "interface": {
-        "displayName": "人民的龙娘 · 星庭助手",
-        "shortDescription": "检查普通版壁纸、动画与启动文件",
-        "longDescription": "本插件为 Windows 普通版提供只读检查。它会核对动画和壁纸文件，读取音量与外观配置，帮你排查缺少运行时或谢幕未触发的原因。 需要单独解压对应的 Windows 启动器。仅在你指定的目录和本机进行检查，不上传文件。\n\nThis Windows companion checks launcher files, animation settings, wallpaper preferences and runtime availability. It also explains how to adjust the visuals or diagnose a missing farewell. The Windows launcher is a separate download. Inspection stays on your device.\n\nWindows 启动器简介 · About the separate launcher\n\n打开 ChatGPT 的那一刻，银发龙娘在月光下迎你回家。写完最后一句话，彻底退出应用，她的身影便随风化作细沙。《人民的龙娘》普通版是一款为 Windows 版 ChatGPT 设计的外置启动器，用《迎你回家的瞬间》和《风掠成沙》两段动画，为每天的对话留下一声问候和一句道别。\n\n两段动画之间，是你和龙娘共用的「银月星庭」。左侧的她倚窗静坐，右侧的她垂眸读书。深蓝色侧栏里藏着一条熟睡的小龙，细金边和紫色缎带围住画面，把中间最亮的地方留给文字。在右侧打开文件、文件夹或图片预览，两幅立绘就会一起淡出。收起预览，她又回到你身边。\n\n想让画面更清淡，可以右键单击托盘里的银发头像，调整插画浓度、侧栏宽度和边饰。双击头像就能暂停或恢复壁纸。赶时间时，按空格即可跳过动画。最小化到托盘时，龙娘会等你回来，谢幕留到完全退出时再播放。开场和谢幕还可以分别设置音量、全屏模式和播放开关。\n\n普通版沿用你现有的网络连接，不附带 VPN，也不会关闭你正在使用的代理。装饰只出现在聊天窗口里，Windows 桌面和开机启动项都保持原样。\n\nA silver-haired dragon girl greets you in the moonlight when you open ChatGPT. When you finish your last sentence and quit the app, a gust of wind carries her away, grain by grain. The People's Dragon Girl is an external companion launcher for ChatGPT on Windows. Two short films, Welcome Home and Scattered on the Wind, give each session a familiar greeting and a quiet farewell.\n\nBetween those moments, you share a quiet space called Silver Moon Court. On the left, the dragon girl sits beside a moonlit window. On the right, she’s absorbed in a book. Look closely at the midnight-blue sidebar and you’ll spot a tiny sleeping dragon. Fine gold lines and a violet ribbon frame the scene, leaving the brightest part of the window open for your words.\n\nThe artwork makes room when you need it. Open a file, browse a folder or preview an image in the right-hand pane, and both portraits fade away. Close the pane and they return. If you’re comparing two drafts or working through a long piece of code, double-click the silver-haired icon in the system tray to pause the wallpaper. Double-click again to bring it back.\n\nRight-click the same icon to soften the illustrations, adjust the sidebar width or change the decorative trim. Press the space bar to skip a film, or set the volume and full-screen preference for each one separately. You can keep the welcome and turn off the farewell, or the other way around. Minimizing ChatGPT to the tray keeps your session open, so the farewell can wait.\n\nThe Standard Edition uses your existing connection. It comes without a VPN and leaves any proxy you already use in place. The artwork stays inside the chat window. Your Windows desktop background and startup settings stay just as you left them.",
-        "developerName": "yuyi221",
-        "category": "Productivity",
-        "capabilities": [],
-        "defaultPrompt": [
-          "帮我检查银月星庭的壁纸和动画",
-          "为什么最小化后没有谢幕？",
-          "Help me make the portraits less prominent."
-        ],
-        "brandColor": "#513B75",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png"
-      }
-    }
-  }
+    "$schema":  "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+    "name":  "peoples-dragon-girl",
+    "version":  "1.2.0",
+    "description":  "Read-only Windows diagnostics for the Dragon Girl desktop pet, wallpaper and animations. I check your wallpaper, animation settings and volume locally without making changes.",
+    "author":  {
+                   "name":  "yuyi221"
+               },
+    "extensions":  {
+                       "com.openai":  {
+                                          "requires_local_executor":  true,
+                                          "interface":  {
+                                                            "displayName":  "人民的龙娘 · 星庭助手",
+                                                            "shortDescription":  "检查桌宠、壁纸和开场告别动画",
+                                                            "longDescription":  "主人，找不到我了？选好已解压的 Windows 启动器文件夹，我就能检查桌宠文件、启动开关和大小。我会核对壁纸文件、动画开关和音量。检查只在本机进行，不会更改设置。\n\nCan’t find me? Choose the extracted Windows launcher folder. I’ll check the desktop pet files, startup preference and size. I check your wallpaper, animation settings and volume locally without making changes.\n\n这是只读检查助手。桌宠、壁纸和动画在单独下载的 Windows 启动器里。\nThis is a read-only helper. The desktop pet, wallpaper and animations come with the separate Windows launcher.",
+                                                            "developerName":  "yuyi221",
+                                                            "category":  "Productivity",
+                                                            "capabilities":  [
+
+                                                                             ],
+                                                            "defaultPrompt":  [
+                                                                                  "帮我看看龙娘桌宠为什么没有出现",
+                                                                                  "为什么最小化后没有谢幕？",
+                                                                                  "Help me make the portraits less prominent."
+                                                                              ],
+                                                            "brandColor":  "#513B75",
+                                                            "composerIcon":  "./assets/icon.png",
+                                                            "logo":  "./assets/icon.png"
+                                                        }
+                                      }
+                   }
 }
