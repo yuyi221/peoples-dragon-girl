@@ -1,0 +1,20 @@
+{
+  "name": "peoples-dragon-girl-market",
+  "interface": {
+    "displayName": "人民的龙娘 · 星庭助手"
+  },
+  "plugins": [
+    {
+      "name": "peoples-dragon-girl",
+      "source": {
+        "source": "local",
+        "path": "./plugins/peoples-dragon-girl"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
